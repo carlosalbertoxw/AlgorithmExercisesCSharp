@@ -10,6 +10,7 @@ public class TwoPointersSolution
     /// <summary>
     /// Devuelve la suma máxima de dos elementos distintos que sea menor que <paramref name="k"/>,
     /// o -1 si no existe tal par. No modifica el arreglo de entrada.
+    /// Supone enteros positivos (nums[i] ≥ 1), como indica el problema.
     /// </summary>
     public int TwoSumLessThanK(int[] nums, int k)
     {
@@ -46,6 +47,7 @@ public class BruteForceSolution
     /// <summary>
     /// Devuelve la suma máxima de dos elementos distintos que sea menor que <paramref name="k"/>,
     /// o -1 si no existe tal par.
+    /// Supone enteros positivos (nums[i] ≥ 1), como indica el problema.
     /// </summary>
     public int TwoSumLessThanK(int[] nums, int k)
     {

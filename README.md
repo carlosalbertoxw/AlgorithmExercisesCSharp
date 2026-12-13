@@ -1,5 +1,7 @@
 # AlgorithmExercisesCSharp
 
+[![CI](https://github.com/carlosalbertoxw/AlgorithmExercisesCSharp/actions/workflows/ci.yml/badge.svg)](https://github.com/carlosalbertoxw/AlgorithmExercisesCSharp/actions/workflows/ci.yml)
+
 Este repositorio contiene una colección de ejercicios de algoritmos resueltos en C#. Está diseñado para practicar lógica de programación, estructuras de datos y técnicas de resolución de problemas. Cada ejercicio incluye su solución documentada (con enlace al problema original y análisis de complejidad) y sus pruebas unitarias en xUnit v3.
 
 ## Ejercicios
@@ -31,7 +33,8 @@ Las soluciones se agrupan por categoría (siguiendo los temas de [NeetCode](http
 │       ├── TwoPointers/
 │       └── Stacks/
 ├── .github/
-│   ├── workflows/ci.yml               # CI: compila y ejecuta los tests en cada push/PR
+│   ├── workflows/ci.yml               # CI: compila, verifica el formato y ejecuta los tests en cada PR y push a main
+│   ├── workflows/dependabot-auto-merge.yml  # Fusiona los parches y menores de Dependabot si el CI pasa
 │   └── dependabot.yml                 # Actualizaciones automáticas de dependencias
 ├── global.json                        # Usa Microsoft.Testing.Platform para `dotnet test`
 └── AlgorithmExercisesCSharp.slnx
@@ -41,7 +44,7 @@ Convención de nombres: la clase de cada solución se llama `Solution` dentro de
 
 ## Requisitos
 
-- [.NET SDK 10.0](https://dotnet.microsoft.com/download) o superior
+- [.NET SDK 10.0](https://dotnet.microsoft.com/download)
 
 ## Uso
 
@@ -54,6 +57,9 @@ dotnet test
 
 # Ejecutar las pruebas de un ejercicio concreto
 dotnet test --filter-class "*TwoSumTests"
+
+# Aplicar el formato (el CI lo verifica)
+dotnet format
 ```
 
 ## Agregar un nuevo ejercicio
@@ -61,7 +67,8 @@ dotnet test --filter-class "*TwoSumTests"
 1. Elige la categoría (o crea una nueva, p. ej. `SlidingWindow/`, `LinkedLists/`, `DynamicProgramming/`) y crea la carpeta `src/AlgorithmExercises/<Categoría>/<NombreDelEjercicio>/` con la clase `Solution`, usando el namespace `AlgorithmExercises.<Categoría>.<NombreDelEjercicio>`.
 2. Documenta la clase con un comentario XML que incluya el enlace al problema y la complejidad.
 3. Agrega sus pruebas en `tests/AlgorithmExercises.Tests/<Categoría>/<NombreDelEjercicio>Tests.cs`, espejando la ruta de la solución. Nombra los métodos de prueba como `Metodo_ResultadoEsperado_Condicion` y usa `[Theory]` para agrupar casos.
-4. Añade la fila correspondiente a la tabla de ejercicios de este README.
+4. Aplica el formato con `dotnet format`.
+5. Añade la fila correspondiente a la tabla de ejercicios de este README.
 
 ## Licencia
 
