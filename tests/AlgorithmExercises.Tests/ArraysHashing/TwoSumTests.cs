@@ -9,6 +9,7 @@ public class TwoSumTests
     [InlineData(new[] { -3, 4, 3, 90 }, 0, new[] { 0, 2 })]   // números negativos
     [InlineData(new[] { 3, 2, 4 }, 6, new[] { 1, 2 })]        // no usa el mismo elemento dos veces (3 + 3)
     [InlineData(new[] { 3, 3 }, 6, new[] { 0, 1 })]           // valores repetidos
+    [InlineData(new[] { 1, 1, 5 }, 6, new[] { 0, 2 })]        // conserva el primer índice de un valor repetido
     public void TwoSum_ReturnsIndices_WhenSolutionExists(int[] nums, int target, int[] expected)
     {
         Assert.Equal(expected, new Solution().TwoSum(nums, target));

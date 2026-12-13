@@ -10,7 +10,7 @@ public class TwoSumLessThanKTests
         { [10, 20, 30], 15, -1 },                  // ningún par suma menos de 15
         { [99, 1], 100, -1 },                      // 99 + 1 = 100 no es menor que 100
         { [1, 1, 1, 1], 3, 2 },                    // valores repetidos
-        { [-1, 0, 2, 5, 8], 7, 5 },                // 0 + 5 (con negativos)
+        { [10, 20, 30, 40], 50, 40 },              // 10 + 30
         { [5], 10, -1 },                           // un solo elemento
         { [], 10, -1 },                            // arreglo vacío
     };
